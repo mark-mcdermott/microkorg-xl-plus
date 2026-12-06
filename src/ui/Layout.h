@@ -20,13 +20,13 @@ struct Layout
     enum Mark { EditMark, GlobalMark, ArrowLeftMark, ArrowRightMark, CursorRow, NumMarks };
 
     struct KnobSpot { Point centre; float tickRadius = 0; };
-    struct DialSpot { Point centre; float tickRadius = 0, firstAngle = 0, stepAngle = 0, hitRadius = 0; int positions = 0; };
+    struct DialSpot { Point centre; float tickRadius = 0, firstAngle = 0, stepAngle = 0, hitRadius = 0; int positions = 0; float markerRadius = 0; };
     struct Lever { Rect slot; Point nub; float travel = 0; };
     struct Row { float x = 0, y = 0, pitch = 0, width = 0, height = 0; };
 
-    float width = 0, height = 0;
+    Rect crop;   // the part of the photo the window shows
     std::array<KnobSpot, NumKnobs> knobs;
-    float knobSweepDegrees = 300, knobHitRadius = 0;
+    float knobSweepDegrees = 300, knobHitRadius = 0, knobMarkerRadius = 0;
     std::array<DialSpot, NumDials> dials;
     std::array<Point, NumLeds> leds;
     std::array<Rect, 4> buttons;

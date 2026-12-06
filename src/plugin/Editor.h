@@ -19,6 +19,8 @@ public:
     void mouseDown (const juce::MouseEvent&) override;
     void mouseDrag (const juce::MouseEvent&) override;
     void mouseUp (const juce::MouseEvent&) override;
+    bool keyPressed (const juce::KeyPress&) override;
+    bool keyStateChanged (bool isKeyDown) override;
     void modifierKeysChanged (const juce::ModifierKeys&) override;
 
 private:
@@ -33,7 +35,8 @@ private:
         LcdState lcd;
         LedState leds;
         bool beat = false;
-        int lever[2] {}, key = -1;
+        int lever[2] {};
+        uint64_t keys = 0;
         float wheels[2] {};
         juce::String signature() const;
     };
@@ -41,23 +44,26 @@ private:
     void timerCallback() override;
     Snapshot capture();
     Hit controlAt (Layout::Point) const;
-    Layout::Point toPhoto (juce::Point<float> p) const { return p / scale(); }
-    float scale() const { return static_cast<float> (getWidth()) / layout.width; }
+    Layout::Point toPhoto (juce::Point<float> p) const { return p / scale() + layout.crop.getPosition(); }
+    float scale() const { return static_cast<float> (getWidth()) / layout.crop.getWidth(); }
     void holdShift (bool down);
     void playKey (int key, float velocity);
+    int noteForKey (int key);
+    void paintMarker (juce::Graphics&, Layout::Point centre, float radius, float degrees) const;
     void setWheel (int wheel, float y);
-    void paintTick (juce::Graphics&, Layout::Point centre, float radius, float degrees) const;
     void paintSprite (juce::Graphics&, const juce::Image&, Layout::Point centre) const;
 
     Processor& synth;
     Layout layout;
     Lcd lcd;
-    juce::Image faceplate, scaledFaceplate, tick, bankB, nubOctave, nubTimbre, ledYellow, ledAmber;
+    juce::Image faceplate, scaledFaceplate, bankB, nubOctave, nubTimbre, ledYellow, ledAmber;
     std::array<juce::Image, 3> ledOctave;
 
     Hit active;
     float dragStart = 0;
     int dialStart = 0, leverPush[2] {}, heldKey = -1, heldNote = -1;
+    bool bankDragged = false;
+    std::array<int, 37> typedNotes;
     bool shiftFromKeyboard = false;
     Snapshot shown;
     juce::String shownSignature;

@@ -1,5 +1,8 @@
 {
   "source": { "width": 3402, "height": 1432 },
+  "crop": [8, 12, 3392, 1414],
+  "background": [104, 106, 110],
+  "screws": { "radius": 17.5, "centres": [[138, 321], [1676, 319], [2317, 318], [3260, 316], [138, 725], [1673, 721], [2315, 719], [3258, 720]] },
   "knobs": {
     "volume": { "centre": [222, 497], "tickRadius": 39, "photoAngle": -1.5 },
     "tempo":  { "centre": [410, 500], "tickRadius": 38, "photoAngle": -3.0 },
@@ -8,11 +11,12 @@
     "knob3":  { "centre": [3120, 618], "tickRadius": 40, "photoAngle": 0 }
   },
   "knobSweepDegrees": 300,
-  "knobHitRadius": 56,
+  "knobHitRadius": 66,
+  "knobMarkerRadius": 29,
   "dials": {
-    "function": { "centre": [2492, 458], "tickRadius": 40, "photoAngle": 159, "firstAngle": 10, "stepAngle": 32, "positions": 6, "hitRadius": 56 },
-    "genre":    { "centre": [941, 553],  "tickRadius": 99, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 134 },
-    "category": { "centre": [1446, 553], "tickRadius": 98, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 134 }
+    "function": { "centre": [2492, 458], "tickRadius": 40, "photoAngle": 159, "firstAngle": 10, "stepAngle": 32, "positions": 6, "hitRadius": 64, "markerRadius": 29 },
+    "genre":    { "centre": [941, 553],  "tickRadius": 99, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 140, "markerRadius": 80 },
+    "category": { "centre": [1446, 553], "tickRadius": 98, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 140, "markerRadius": 80 }
   },
   "tickEraseRadius": 8,
   "leds": {

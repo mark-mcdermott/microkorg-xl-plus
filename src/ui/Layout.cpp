@@ -29,8 +29,7 @@ Layout Layout::load()
     const auto json = juce::JSON::parse (juce::String::fromUTF8 (XlAssets::layout_json, XlAssets::layout_jsonSize));
     jassert (json.isObject());
     Layout layout;
-    layout.width = number (json["source"]["width"]);
-    layout.height = number (json["source"]["height"]);
+    layout.crop = rect (json["crop"]);
 
     static constexpr const char* knobNames[] = { "volume", "tempo", "knob1", "knob2", "knob3" };
     for (size_t i = 0; i < NumKnobs; ++i)
@@ -40,13 +39,15 @@ Layout Layout::load()
     }
     layout.knobSweepDegrees = number (json["knobSweepDegrees"]);
     layout.knobHitRadius = number (json["knobHitRadius"]);
+    layout.knobMarkerRadius = number (json["knobMarkerRadius"]);
 
     static constexpr const char* dialNames[] = { "function", "genre", "category" };
     for (size_t i = 0; i < NumDials; ++i)
     {
         const auto dial = json["dials"][dialNames[i]];
         layout.dials[i] = { point (dial["centre"]), number (dial["tickRadius"]), number (dial["firstAngle"]),
-                            number (dial["stepAngle"]), number (dial["hitRadius"]), static_cast<int> (dial["positions"]) };
+                            number (dial["stepAngle"]), number (dial["hitRadius"]), static_cast<int> (dial["positions"]),
+                            dial.hasProperty ("markerRadius") ? number (dial["markerRadius"]) : 0.0f };
     }
 
     static constexpr const char* ledNames[] = { "tempo", "octaveDown", "octaveUp", "arpOn", "vocoder", "write", "exitShift", "originalValue", "timbre1", "timbre2" };

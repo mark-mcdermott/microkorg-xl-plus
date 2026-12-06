@@ -156,6 +156,56 @@ def bank_b_patch(img, rect):
     save_rgba(flipped, alpha, "bank_b.png")
 
 
+def redraw_screws(img, screws):
+    """The photo's screw heads are smeared. Each is replaced by a drawn Phillips
+    head lit from the upper left like the rest of the panel."""
+    radius, scale = screws["radius"], 4
+    rng = np.random.default_rng(11)
+    half = int(radius + 8)
+    yy, xx = (np.mgrid[0:2 * half * scale, 0:2 * half * scale] + 0.5) / scale - half
+    r = np.hypot(xx, yy)
+    for cx, cy in screws["centres"]:
+        x0, y0 = int(round(cx)) - half, int(round(cy)) - half
+        region = img[y0:y0 + 2 * half, x0:x0 + 2 * half]
+        ry, rx = np.mgrid[0:2 * half, 0:2 * half] - half + 0.5
+        ring = (np.hypot(rx, ry) > radius + 4) & (np.hypot(rx, ry) < radius + 7)
+        panel = np.median(region[ring], axis=0)
+        cover = np.clip((radius + 3 - np.hypot(rx, ry)) / 2, 0, 1)[..., None]
+        region[:] = region * (1 - cover) + panel * cover
+
+        turn = rng.uniform(0, np.pi / 2)
+        u, v = xx * np.cos(turn) + yy * np.sin(turn), -xx * np.sin(turn) + yy * np.cos(turn)
+        light = -(xx + yy) / (radius * 1.414)
+        dome = np.sqrt(np.clip(1 - (r / radius) ** 2, 0, 1))
+        shade = 150 + 62 * light + 38 * dome + 10 * np.sin(np.arctan2(yy, xx) * 2 + turn) * (r / radius)
+        shade = np.where(r > radius - 1.6, shade * 0.55, shade)
+        arm, width = radius * 0.56, radius * 0.11
+        slot = ((np.abs(u) < arm) & (np.abs(v) < width)) | ((np.abs(v) < arm) & (np.abs(u) < width))
+        lip = ((np.abs(u) < arm + 0.8) & (np.abs(v) < width + 0.8)) | ((np.abs(v) < arm + 0.8) & (np.abs(u) < width + 0.8))
+        shade = np.where(lip & ~slot, shade + 28 * np.sign(xx + yy), shade)
+        shade = np.where(slot, 38 + 30 * np.clip((xx + yy) / radius, -1, 1), shade)
+        alpha = np.clip((radius - r) * scale / 2 + 0.5, 0, 1)
+        shadow = 0.45 * np.clip((radius + 2.5 - np.hypot(xx - 1.5, yy - 2.0)) / 2.5, 0, 1)
+
+        def shrink(a):
+            return a.reshape(2 * half, scale, 2 * half, scale).mean(axis=(1, 3))
+
+        shade, alpha, shadow = shrink(np.clip(shade, 0, 255)), shrink(alpha)[..., None], shrink(shadow)[..., None]
+        metal = shade[..., None] * np.array([0.97, 0.99, 1.02])
+        region[:] = (region * (1 - shadow)) * (1 - alpha) + metal * alpha
+
+
+def grey_background(img, colour):
+    """The photo sits on white. Whatever white touches the image border becomes
+    the window's background grey, blended at the edge so no white fringe is left."""
+    brightness = img.min(axis=2)
+    labels, _ = ndi.label(brightness > 200)
+    border = np.unique(np.concatenate([labels[0], labels[-1], labels[:, 0], labels[:, -1], labels[12], labels[-18]]))
+    outside = ndi.binary_dilation(np.isin(labels, border[border > 0]), iterations=3)
+    alpha = (np.clip((brightness - 60) / 150, 0, 1) * outside)[..., None]
+    img[:] = img * (1 - alpha) + np.array(colour, dtype=float) * alpha
+
+
 def main():
     layout = json.loads((ROOT / "assets/layout.json").read_text())
     OUT.mkdir(parents=True, exist_ok=True)
@@ -178,6 +228,8 @@ def main():
     lift_nub(img, layout["octaveLever"], "octave")
     lift_nub(img, layout["timbreLever"], "timbre")
     bank_b_patch(img, layout["bankLever"]["rect"])
+    redraw_screws(img, layout["screws"])
+    grey_background(img, layout["background"])
 
     Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB").save(OUT / "faceplate.png", optimize=True)
     colours = {"segment": [int(v) for v in segment_colour], "backlight": [int(v) for v in backlight_colour]}

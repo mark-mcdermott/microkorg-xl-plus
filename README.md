@@ -32,8 +32,11 @@ Everything works where it sits on the photo.
 
 - Knobs: drag up and down. They have end stops like the real pots.
 - PROGRAM GENRE, PROGRAM CATEGORY and the function dial: drag up and down to step through the detents.
-- Buttons and the BANK SELECT switch: click. OCTAVE and TIMBRE SELECT: click the left or right half.
+- Buttons: click. BANK SELECT: click to flip it, or drag it up or down.
+- OCTAVE and TIMBRE SELECT: click the left or right half. They spring back like the real levers; the LEDs show the setting.
 - Keys and wheels: click and drag. Playing lower on a key plays it harder.
+- Letter keys play the keyboard chromatically from the lowest C: Z X C V B N M , . / then A to ', then Q to ],
+  then 1 to 4. The window needs to be clicked first so it has the keyboard.
 - Holding EXIT/SHIFT while doing something else: hold the computer's Shift key, since a mouse has one finger.
 
 ## Checking it without opening a window
@@ -43,6 +46,20 @@ Everything works where it sits on the photo.
 ```
 
 writes pictures of the panel in a few states and short WAV renders of 24 programs.
+
+## Matching patches to recordings
+
+`tools/fit/fit.py` fits one program to a monophonic demo clip: it works out which notes were played, then
+searches patch values until the engine playing those notes has the same harmonics and the same note attack
+and tail. Results land in `patches/fitted/`; `tools/fit/embed.py` then builds them into the plugin.
+
+```bash
+python tools/fit/fit.py A53 reference/clips/03_0053.0s_A53_8VESAW_synth.wav
+```
+
+It needs librosa, soundfile, cma and scipy. So far the 16 lead programs are fitted, from an average of 9 dB
+off per harmonic to 3 dB. That is a match by measurement of tone and envelope only: effects, modulation and
+anything polyphonic are not fitted yet.
 
 ## Layout
 
@@ -59,8 +76,8 @@ program names, the effect list.
 
 Guessed, and marked as such in the code:
 
-- The sound of every factory program. Korg publishes names only, so each is a stand-in built from its
-  genre, category and name. Fitting them to the demo recordings is the next job.
+- The sound of every factory program that is not yet fitted (all but the 16 leads). Korg publishes names
+  only, so each of those is a stand-in built from its genre, category and name.
 - Every curve that turns a 0 to 127 value into hertz, seconds or decibels.
 - The PCM and DWGS oscillator waves, which are synthetic stand-ins.
 - The play-mode display layout, INIT PROGRAM values, knob sweep (300 degrees), TEMPO range (20 to 300 BPM),

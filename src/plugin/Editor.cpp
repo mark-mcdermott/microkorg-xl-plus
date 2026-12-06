@@ -9,6 +9,12 @@ namespace
 constexpr int kDefaultWidth = 1360;
 constexpr float kKnobDragPixels = 180.0f, kDialDragPixels = 20.0f;
 constexpr float kWheelTravel = 26.0f;
+constexpr float kSwitchDragPixels = 5.0f;
+constexpr float kTypedVelocity = 0.8f;
+
+// The computer keyboard plays the keys chromatically from the lowest C: the
+// bottom letter row first, then each row above it.
+constexpr char kTypingKeys[] = "zxcvbnm,./asdfghjkl;'qwertyuiop[]1234";
 
 juce::Image sprite (const char* data, int size) { return juce::ImageCache::getFromMemory (data, size); }
 }
@@ -23,7 +29,7 @@ juce::String Editor::Snapshot::signature() const
       << (lcd.edit ? 'e' : '-') << (lcd.global ? 'g' : '-') << (lcd.arrowLeft ? '<' : '-') << (lcd.arrowRight ? '>' : '-')
       << (leds.arpOn ? 1 : 0) << (leds.vocoder ? 1 : 0) << (leds.write ? 1 : 0) << (leds.exitShift ? 1 : 0)
       << (leds.originalValue ? 1 : 0) << (leds.timbre1 ? 1 : 0) << (leds.timbre2 ? 1 : 0) << leds.octaveDown << leds.octaveUp
-      << (beat ? 1 : 0) << lever[0] << lever[1] << '|' << key << '|'
+      << (beat ? 1 : 0) << lever[0] << lever[1] << '|' << juce::String::toHexString (static_cast<juce::int64> (keys)) << '|'
       << juce::roundToInt (wheels[0] * 100.0f) << ',' << juce::roundToInt (wheels[1] * 100.0f);
     return s;
 }
@@ -32,7 +38,6 @@ Editor::Editor (Processor& p) : AudioProcessorEditor (p), synth (p), layout (Lay
 {
     using namespace XlAssets;
     faceplate = sprite (faceplate_png, faceplate_pngSize);
-    tick = sprite (tick_png, tick_pngSize);
     bankB = sprite (bank_b_png, bank_b_pngSize);
     nubOctave = sprite (nub_octave_png, nub_octave_pngSize);
     nubTimbre = sprite (nub_timbre_png, nub_timbre_pngSize);
@@ -43,10 +48,11 @@ Editor::Editor (Processor& p) : AudioProcessorEditor (p), synth (p), layout (Lay
 
     setOpaque (true);
     setWantsKeyboardFocus (true);
-    const double aspect = static_cast<double> (layout.width) / static_cast<double> (layout.height);
+    typedNotes.fill (-1);
+    const double aspect = static_cast<double> (layout.crop.getWidth()) / static_cast<double> (layout.crop.getHeight());
     setResizable (true, true);
     getConstrainer()->setFixedAspectRatio (aspect);
-    setResizeLimits (800, juce::roundToInt (800 / aspect), 3402, 1432);
+    setResizeLimits (800, juce::roundToInt (800 / aspect), juce::roundToInt (layout.crop.getWidth()), juce::roundToInt (layout.crop.getHeight()));
     setSize (kDefaultWidth, juce::roundToInt (kDefaultWidth / aspect));
     shown = capture();
     shownSignature = shown.signature();
@@ -57,6 +63,8 @@ Editor::~Editor()
 {
     stopTimer();
     if (heldNote >= 0) synth.keyboard.noteOff (1, heldNote, 0.0f);
+    for (int note : typedNotes)
+        if (note >= 0) synth.keyboard.noteOff (1, note, 0.0f);
     if (shiftFromKeyboard) synth.withPanel ([] (Panel& panel) { panel.pressButton (Button::ExitShift, false); return 0; });
 }
 
@@ -76,7 +84,9 @@ Editor::Snapshot Editor::capture()
     s.beat = synth.beatLit.load();
     s.lever[0] = leverPush[0];
     s.lever[1] = leverPush[1];
-    s.key = heldKey;
+    if (heldKey >= 0) s.keys |= uint64_t { 1 } << heldKey;
+    for (size_t i = 0; i < typedNotes.size(); ++i)
+        if (typedNotes[i] >= 0) s.keys |= uint64_t { 1 } << i;
     s.wheels[0] = synth.pitchWheel.load();
     s.wheels[1] = synth.modWheel.load();
     return s;
@@ -92,11 +102,20 @@ void Editor::timerCallback()
     repaint();
 }
 
-void Editor::paintTick (juce::Graphics& g, Layout::Point centre, float radius, float degrees) const
+// The photo's own pointers are specks on the rim that vanish against anything
+// bright, so every knob gets a drawn pointer on its cap that reads at any setting.
+void Editor::paintMarker (juce::Graphics& g, Layout::Point centre, float radius, float degrees) const
 {
-    const auto half = static_cast<float> (tick.getWidth()) * 0.5f;
-    g.drawImageTransformed (tick, juce::AffineTransform::translation (centre.x - half, centre.y - radius - half)
-                                      .rotated (juce::degreesToRadians (degrees), centre.x, centre.y));
+    const bool small = radius < 50.0f;
+    const auto bar = (small ? juce::Rectangle<float> (6.0f, 15.0f) : juce::Rectangle<float> (8.0f, 22.0f)).withCentre ({ centre.x, centre.y - radius });
+    const auto turn = juce::AffineTransform::rotation (juce::degreesToRadians (degrees), centre.x, centre.y);
+    juce::Path path;
+    path.addRoundedRectangle (bar, bar.getWidth() * 0.5f);
+    path.applyTransform (turn);
+    g.setColour (juce::Colours::black.withAlpha (0.45f));
+    g.strokePath (path, juce::PathStrokeType (small ? 2.0f : 3.0f));
+    g.setColour (juce::Colour (0xfff6f6f2));
+    g.fillPath (path);
 }
 
 void Editor::paintSprite (juce::Graphics& g, const juce::Image& image, Layout::Point centre) const
@@ -111,11 +130,11 @@ void Editor::paint (juce::Graphics& g)
     const int targetWidth = juce::roundToInt (static_cast<float> (getWidth()) * pixels);
     const int targetHeight = juce::roundToInt (static_cast<float> (getHeight()) * pixels);
     if (scaledFaceplate.getWidth() != targetWidth || scaledFaceplate.getHeight() != targetHeight)
-        scaledFaceplate = faceplate.rescaled (targetWidth, targetHeight, juce::Graphics::highResamplingQuality);
+        scaledFaceplate = faceplate.getClippedImage (layout.crop.toNearestInt()).rescaled (targetWidth, targetHeight, juce::Graphics::highResamplingQuality);
     g.setImageResamplingQuality (juce::Graphics::highResamplingQuality);
     g.drawImage (scaledFaceplate, getLocalBounds().toFloat());
 
-    g.addTransform (juce::AffineTransform::scale (scale()));
+    g.addTransform (juce::AffineTransform::translation (-layout.crop.getX(), -layout.crop.getY()).scaled (scale()));
     const auto& s = shown;
 
     for (int i = 0; i < 2; ++i)
@@ -130,11 +149,13 @@ void Editor::paint (juce::Graphics& g)
         g.drawImage (faceplate.getClippedImage (source), area.translated (0.0f, travel + (travel > 0 ? -area.getHeight() : area.getHeight())));
     }
 
-    if (s.key >= 0)
+    for (int key = 0; key < layout.numKeys(); ++key)
     {
-        const bool black = layout.keyShape (s.key).getBounds().getBottom() < layout.whiteBottom - 1.0f;
+        if (((s.keys >> key) & 1) == 0) continue;
+        const auto shape = layout.keyShape (key);
+        const bool black = shape.getBounds().getBottom() < layout.whiteBottom - 1.0f;
         g.setColour (black ? juce::Colours::white.withAlpha (0.10f) : juce::Colours::black.withAlpha (0.16f));
-        g.fillRectList (layout.keyShape (s.key));
+        g.fillRectList (shape);
     }
 
     if (s.bank == 1) g.drawImageAt (bankB, juce::roundToInt (layout.bankLever.getX()), juce::roundToInt (layout.bankLever.getY()));
@@ -142,11 +163,12 @@ void Editor::paint (juce::Graphics& g)
     paintSprite (g, nubTimbre, layout.timbreLever.nub.translated (static_cast<float> (s.lever[1]) * layout.timbreLever.travel, 0.0f));
 
     for (size_t i = 0; i < Layout::NumKnobs; ++i)
-        paintTick (g, layout.knobs[i].centre, layout.knobs[i].tickRadius, (s.knobs[i] - 0.5f) * layout.knobSweepDegrees);
+        paintMarker (g, layout.knobs[i].centre, layout.knobMarkerRadius, (s.knobs[i] - 0.5f) * layout.knobSweepDegrees);
     for (size_t i = 0; i < Layout::NumDials; ++i)
     {
         const auto& dial = layout.dials[i];
-        paintTick (g, dial.centre, dial.tickRadius, dial.firstAngle + dial.stepAngle * static_cast<float> (s.dials[i]));
+        const float degrees = dial.firstAngle + dial.stepAngle * static_cast<float> (s.dials[i]);
+        paintMarker (g, dial.centre, dial.markerRadius, degrees);
     }
 
     for (size_t i = 0; i < 4; ++i)
@@ -174,7 +196,7 @@ Editor::Hit Editor::controlAt (Layout::Point p) const
         if (p.getDistanceFrom (layout.dials[i].centre) <= layout.dials[i].hitRadius) return { Target::Dial, static_cast<int> (i) };
     for (size_t i = 0; i < 4; ++i)
         if (layout.buttons[i].expanded (4.0f).contains (p)) return { Target::Button, static_cast<int> (i) };
-    if (layout.bankLever.expanded (10.0f).contains (p)) return { Target::BankLever, 0 };
+    if (layout.bankLever.expanded (16.0f).contains (p)) return { Target::BankLever, 0 };
     if (layout.octaveLever.slot.expanded (8.0f).contains (p)) return { Target::OctaveLever, 0 };
     if (layout.timbreLever.slot.expanded (8.0f).contains (p)) return { Target::TimbreLever, 1 };
     for (size_t i = 0; i < 2; ++i)
@@ -201,9 +223,39 @@ void Editor::playKey (int key, float velocity)
     heldKey = key;
     heldNote = -1;
     if (key < 0) return;
-    const int octave = synth.withPanel ([] (Panel& panel) { return panel.octaveShift(); });
-    heldNote = juce::jlimit (0, 127, kLowestKeyNote + key + 12 * octave);
+    heldNote = noteForKey (key);
     synth.keyboard.noteOn (1, heldNote, velocity);
+}
+
+int Editor::noteForKey (int key)
+{
+    const int octave = synth.withPanel ([] (Panel& panel) { return panel.octaveShift(); });
+    return juce::jlimit (0, 127, kLowestKeyNote + key + 12 * octave);
+}
+
+bool Editor::keyPressed (const juce::KeyPress& key)
+{
+    const auto typed = juce::CharacterFunctions::toLowerCase (key.getTextCharacter());
+    return typed != 0 && juce::String (kTypingKeys).containsChar (typed);
+}
+
+bool Editor::keyStateChanged (bool)
+{
+    bool changed = false;
+    for (size_t i = 0; i < typedNotes.size(); ++i)
+    {
+        const bool down = juce::KeyPress::isKeyCurrentlyDown (kTypingKeys[i]);
+        if (down == (typedNotes[i] >= 0)) continue;
+        changed = true;
+        if (down) synth.keyboard.noteOn (1, typedNotes[i] = noteForKey (static_cast<int> (i)), kTypedVelocity);
+        else
+        {
+            synth.keyboard.noteOff (1, typedNotes[i], 0.0f);
+            typedNotes[i] = -1;
+        }
+    }
+    if (changed) timerCallback();
+    return changed;
 }
 
 void Editor::setWheel (int wheel, float y)
@@ -226,9 +278,7 @@ void Editor::mouseDown (const juce::MouseEvent& e)
         case Target::Button:
             synth.withPanel ([this] (Panel& panel) { panel.pressButton (static_cast<Button> (active.index), true); return 0; });
             break;
-        case Target::BankLever:
-            synth.withPanel ([&] (Panel& panel) { panel.setBank (p.y > layout.bankLever.getCentreY() ? 1 : 0); return 0; });
-            break;
+        case Target::BankLever: bankDragged = false; break;
         case Target::OctaveLever:
         case Target::TimbreLever:
         {
@@ -282,6 +332,14 @@ void Editor::mouseDrag (const juce::MouseEvent& e)
             });
             break;
         }
+        case Target::BankLever:
+            // A flick up is A and down is B; a plain click (see mouseUp) flips it.
+            if (std::abs (dragged) >= kSwitchDragPixels)
+            {
+                bankDragged = true;
+                synth.withPanel ([&] (Panel& panel) { panel.setBank (dragged < 0 ? 1 : 0); return 0; });
+            }
+            break;
         case Target::Wheel: setWheel (active.index, p.y); break;
         case Target::Key:
         {
@@ -291,7 +349,7 @@ void Editor::mouseDrag (const juce::MouseEvent& e)
             playKey (layout.keyAt (p), juce::jlimit (0.3f, 1.0f, 0.3f + 0.7f * (p.y - top) / (bottom - top)));
             break;
         }
-        case Target::None: case Target::Button: case Target::BankLever: case Target::OctaveLever: case Target::TimbreLever: break;
+        case Target::None: case Target::Button: case Target::OctaveLever: case Target::TimbreLever: break;
     }
     timerCallback();
 }
@@ -311,7 +369,10 @@ void Editor::mouseUp (const juce::MouseEvent&)
             if (active.index == 0) synth.pitchWheel.store (0.0f);
             break;
         case Target::Key: playKey (-1, 0.0f); break;
-        case Target::None: case Target::Knob: case Target::Dial: case Target::BankLever: break;
+        case Target::BankLever:
+            if (! bankDragged) synth.withPanel ([] (Panel& panel) { panel.setBank (1 - panel.bankPosition()); return 0; });
+            break;
+        case Target::None: case Target::Knob: case Target::Dial: break;
     }
     active = {};
     timerCallback();
