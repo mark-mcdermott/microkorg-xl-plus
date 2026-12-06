@@ -1,0 +1,11 @@
+build/
+.DS_Store
+reference/.venv/
+__pycache__/
+reference/clips/
+reference/frames/
+reference/stems/
+reference/videos/
+reference/spotcheck/
+reference/docs/
+snapshots/

@@ -1,0 +1,69 @@
+{
+  "source": { "width": 3402, "height": 1432 },
+  "knobs": {
+    "volume": { "centre": [222, 497], "tickRadius": 39, "photoAngle": -1.5 },
+    "tempo":  { "centre": [410, 500], "tickRadius": 38, "photoAngle": -3.0 },
+    "knob1":  { "centre": [2753, 613], "tickRadius": 40, "photoAngle": 0 },
+    "knob2":  { "centre": [2937, 613], "tickRadius": 41, "photoAngle": 0 },
+    "knob3":  { "centre": [3120, 618], "tickRadius": 40, "photoAngle": 0 }
+  },
+  "knobSweepDegrees": 300,
+  "knobHitRadius": 56,
+  "dials": {
+    "function": { "centre": [2492, 458], "tickRadius": 40, "photoAngle": 159, "firstAngle": 10, "stepAngle": 32, "positions": 6, "hitRadius": 56 },
+    "genre":    { "centre": [941, 553],  "tickRadius": 99, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 134 },
+    "category": { "centre": [1446, 553], "tickRadius": 98, "photoAngle": -103, "firstAngle": -105, "stepAngle": 30, "positions": 8, "hitRadius": 134 }
+  },
+  "tickEraseRadius": 8,
+  "leds": {
+    "tempo":         { "centre": [474, 429],  "litIn": "tempo" },
+    "octaveDown":    { "centre": [238, 629],  "litIn": "octaveDown" },
+    "octaveUp":      { "centre": [426, 629],  "litIn": null },
+    "arpOn":         { "centre": [1797, 590], "litIn": "arpOn" },
+    "vocoder":       { "centre": [1929, 590], "litIn": "vocoder" },
+    "write":         { "centre": [2060, 589], "litIn": null },
+    "exitShift":     { "centre": [2192, 589], "litIn": null },
+    "originalValue": { "centre": [2374, 456], "litIn": "originalValue" },
+    "timbre1":       { "centre": [2391, 621], "litIn": "timbre1" },
+    "timbre2":       { "centre": [2581, 621], "litIn": null }
+  },
+  "ledSpriteSize": 48,
+  "buttons": {
+    "arpOn":     [1737, 650, 1859, 691],
+    "vocoder":   [1868, 650, 1990, 691],
+    "write":     [2001, 650, 2122, 691],
+    "exitShift": [2132, 650, 2255, 691]
+  },
+  "bankLever":   { "rect": [604, 474, 662, 606] },
+  "octaveLever": { "slot": [285, 606, 378, 651], "nub": [324, 632], "nubRadius": 19, "travel": 17 },
+  "timbreLever": { "slot": [2444, 601, 2530, 641], "nub": [2492, 620], "nubRadius": 18, "travel": 15 },
+  "lcd": {
+    "glass": [1829, 361, 2163, 536],
+    "upperRow": { "x": 1847, "y": 404, "pitch": 32.5, "width": 24, "height": 46 },
+    "lowerRow": { "x": 1847, "y": 460, "pitch": 32.5, "width": 24, "height": 47 },
+    "slant": 0.16,
+    "marks": {
+      "battery":    [1885, 373, 1924, 391],
+      "edit":       [1930, 373, 1981, 391],
+      "global":     [1985, 373, 2053, 391],
+      "arrowLeft":  [2058, 373, 2082, 391],
+      "arrowRight": [2082, 373, 2106, 391],
+      "clip":       [2113, 373, 2147, 403],
+      "meter1":     [2113, 403, 2147, 428],
+      "meter2":     [2113, 428, 2147, 453],
+      "meter3":     [2113, 453, 2147, 477],
+      "meter4":     [2113, 477, 2147, 501],
+      "meter5":     [2113, 501, 2147, 526],
+      "cursorRow":  [1840, 511, 2106, 525]
+    }
+  },
+  "wheels": {
+    "pitch": { "rect": [137, 923, 200, 1180] },
+    "mod":   { "rect": [318, 923, 383, 1180] }
+  },
+  "keys": {
+    "whiteTop": 807, "whiteBottom": 1305, "blackTop": 792, "blackBottom": 1110,
+    "white": [[500,617],[623,743],[749,868],[875,994],[1001,1121],[1127,1246],[1253,1370],[1376,1494],[1500,1620],[1625,1745],[1751,1870],[1877,1997],[2004,2124],[2131,2248],[2255,2375],[2380,2499],[2505,2624],[2629,2749],[2755,2875],[2881,3001],[3006,3126],[3132,3253]],
+    "black": [[577,640],[728,793],[947,1012],[1092,1157],[1236,1300],[1451,1515],[1603,1668],[1821,1886],[1966,2032],[2112,2176],[2328,2392],[2479,2544],[2696,2762],[2841,2906],[2987,3051]]
+  }
+}

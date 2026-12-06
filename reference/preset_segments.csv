@@ -1,0 +1,294 @@
+playlist_index,video_id,start_s,end_s,program,name_ocr,frames_seen,confidence,name_official,name_check,program_by_name,context,arp_forced,native_role
+01,IlQd5-o_o5o,4.5,58.0,A46,PHASE EP,102,0.888,PHASE EP,match,A46,vintage keys demo,False,True
+01,IlQd5-o_o5o,58.5,113.0,B16,WURLY EP,109,0.871,WURLY EP,match,B16,vintage keys demo,False,True
+01,IlQd5-o_o5o,113.5,167.5,B56,ORGAN,108,1.000,ORGAN,match,B56,vintage keys demo,False,True
+01,IlQd5-o_o5o,168.0,222.5,A86,SYN CLAV,109,1.000,SYN CLAV,match,A86,vintage keys demo,False,True
+01,IlQd5-o_o5o,223.0,277.0,B86,VPM EP,108,0.404,VPM EP,match,B86,vintage keys demo,False,True
+02,ysxc4GnZb9k,8.5,21.0,A11,ANALOG,25,1.000,ANALOG,match,A11,poly/keys demo,False,True
+02,ysxc4GnZb9k,21.5,33.0,A14,TIMELINE,23,1.000,TIMELINE,match,A14,poly/keys demo,False,False
+02,ysxc4GnZb9k,33.5,44.5,A21,OB JUMPR,22,1.000,OB JUMPR,match,A21,poly/keys demo,False,True
+02,ysxc4GnZb9k,45.0,56.5,A31,SYNBRASS,23,1.000,SYNBRASS,match,A31,poly/keys demo,False,True
+02,ysxc4GnZb9k,57.0,69.0,A54,BUILDER,24,1.000,BUILDER,match,A54,poly/keys demo,False,False
+02,ysxc4GnZb9k,69.5,81.5,A61,FILLER,24,1.000,FILLER,match,A61,poly/keys demo,False,True
+02,ysxc4GnZb9k,82.0,93.0,A72,MS - 101,22,1.000,MS-101,match,A72,poly/keys demo,False,False
+02,ysxc4GnZb9k,93.5,107.0,A74,TRIPCYCL,27,0.889,TRIPCYCL,match,A74,poly/keys demo,False,False
+02,ysxc4GnZb9k,107.5,118.0,B11,POLYLINE,21,1.000,POLYLINE,match,B11,poly/keys demo,False,True
+02,ysxc4GnZb9k,118.5,129.5,B21,SEP WAVE,22,1.000,SEP WAVE,match,B21,poly/keys demo,False,True
+02,ysxc4GnZb9k,130.0,140.0,B41,TIKTOK,20,1.000,TIKTOK,match,B41,poly/keys demo,False,True
+02,ysxc4GnZb9k,144.0,155.0,B44,TLKVOXER,22,0.386,TLKVOXER,match,B44,poly/keys demo,False,False
+02,ysxc4GnZb9k,155.5,167.0,B51,TRANCER,23,1.000,TRANCER,match,B51,poly/keys demo,False,True
+02,ysxc4GnZb9k,167.5,179.0,B54,DIGIPUMP,23,0.870,DIGIPUMP,match,B54,poly/keys demo,False,False
+02,ysxc4GnZb9k,180.0,190.5,B61,SCREAMER,21,1.000,SCREAMER,match,B61,poly/keys demo,False,True
+02,ysxc4GnZb9k,191.0,202.0,B71,IDM5100,22,1.000,IDM5100,match,B71,poly/keys demo,False,True
+02,ysxc4GnZb9k,202.5,215.0,B76,DEEPBELL,25,1.000,DEEPBELL,match,B76,poly/keys demo,False,True
+02,ysxc4GnZb9k,215.5,227.5,B81,SQ COMP,24,1.000,SQ COMP,match,B81,poly/keys demo,False,True
+02,ysxc4GnZb9k,228.0,240.0,B84,PHAZKIT,24,0.708,PHAZKIT,match,B84,poly/keys demo,False,False
+02,ysxc4GnZb9k,243.5,254.0,A36,SG PIANO,21,1.000,SG PIANO,match,A36,poly/keys demo,False,True
+02,ysxc4GnZb9k,254.5,265.5,A46,PHASE EP,22,1.000,PHASE EP,match,A46,poly/keys demo,False,True
+02,ysxc4GnZb9k,266.0,276.5,A86,SYNCLAV,21,1.000,SYN CLAV,match,A86,poly/keys demo,False,True
+02,ysxc4GnZb9k,277.0,288.0,B16,WURLY EP,22,1.000,WURLY EP,match,B16,poly/keys demo,False,True
+02,ysxc4GnZb9k,288.0,299.0,B26,C-PIANO,22,1.000,C-PIANO,match,B26,poly/keys demo,False,True
+02,ysxc4GnZb9k,299.5,310.0,B36,DYNO EP,21,1.000,DYNO EP,match,B36,poly/keys demo,False,True
+02,ysxc4GnZb9k,310.5,320.5,B46,PLAYTHAT,20,1.000,PLAYTHAT,match,B46,poly/keys demo,False,True
+02,ysxc4GnZb9k,321.0,332.0,B86,VPM EP,22,1.000,VPM EP,match,B86,poly/keys demo,False,True
+02,ysxc4GnZb9k,335.0,345.5,A26,VOX ORG,21,1.000,VOX ORG,match,A26,poly/keys demo,False,True
+02,ysxc4GnZb9k,346.0,356.5,A56,M1 ORGAN,21,0.714,M1 ORGAN,match,A56,poly/keys demo,False,True
+02,ysxc4GnZb9k,357.0,368.0,B56,ORGAN,22,1.000,ORGAN,match,B56,poly/keys demo,False,True
+03,Z1poYgEp2sA,4.0,15.5,A13,WAKELEAD,23,1.000,WAKELEAD,match,A13,lead category demo,False,True
+03,Z1poYgEp2sA,16.0,28.0,A23,ROBOSYNC,24,1.000,ROBOSYNC,match,A23,lead category demo,False,True
+03,Z1poYgEp2sA,28.5,40.5,A33,FUSIONLD,24,1.000,FUSIONLD,match,A33,lead category demo,False,True
+03,Z1poYgEp2sA,41.0,52.5,A43,WHEEL LD,23,1.000,WHEEL LD,match,A43,lead category demo,False,True
+03,Z1poYgEp2sA,53.0,65.0,A53,SVESAW,24,0.406,8VESAW,close,A53,lead category demo,False,True
+03,Z1poYgEp2sA,65.5,77.5,A63,SCARYLD,24,1.000,SCARY LD,match,A63,lead category demo,False,True
+03,Z1poYgEp2sA,78.0,90.0,A73,PHUNKYLD,24,0.979,PHUNKYLD,match,A73,lead category demo,False,True
+03,Z1poYgEp2sA,90.5,102.0,A83,UNISONSQ,23,0.652,UNISONSQ,match,A83,lead category demo,False,True
+03,Z1poYgEp2sA,105.0,117.0,B13,ARPELEON,24,1.000,ARPELEON,match,B13,lead category demo,False,True
+03,Z1poYgEp2sA,117.5,129.0,B23,MG 5THLD,23,1.000,MG 5THLD,match,B23,lead category demo,False,True
+03,Z1poYgEp2sA,130.0,141.5,B33,POCKETLD,23,1.000,POCKETLD,match,B33,lead category demo,False,True
+03,Z1poYgEp2sA,142.0,154.0,B43,FUN LEAD,24,1.000,FUN LEAD,match,B43,lead category demo,False,True
+03,Z1poYgEp2sA,154.5,166.5,B53,SCREAMLD,24,1.000,SCREAMLD,match,B53,lead category demo,False,True
+03,Z1poYgEp2sA,167.0,178.5,B63,SCIENCE,23,1.000,SCIENCE,match,B63,lead category demo,False,True
+03,Z1poYgEp2sA,179.0,191.0,B73,EDGE LD,24,1.000,EDGE LD,match,B73,lead category demo,False,True
+03,Z1poYgEp2sA,191.5,203.5,B83,DA LEAD,24,1.000,DA LEAD,match,B83,lead category demo,False,True
+03,Z1poYgEp2sA,210.5,222.5,A11,ANALOG,24,1.000,ANALOG,match,A11,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,223.0,235.0,A12,MG BASS,24,1.000,MG BASS,match,A12,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,235.5,247.0,A14,TIMELINE,23,1.000,TIMELINE,match,A14,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,248.0,259.5,A15,TAPE STR,23,1.000,TAPE STR,match,A15,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,260.0,272.0,A16,TAPE FLT,24,1.000,TAPE FLT,match,A16,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,272.5,284.5,A18,VOC PULS,24,1.000,VOC PULS,match,A18,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,285.0,296.5,A21,OB JUMPR,23,1.000,OB JUMPR,match,A21,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,297.0,309.0,A22,BAKIN'BS,24,1.000,BAKIN'BS,match,A22,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,309.5,321.5,A24,VPM ARP,24,1.000,VPM ARP,match,A24,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,322.0,333.5,A28,VOC ENS,23,1.000,VOC ENS,match,A28,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,334.5,346.0,A31,SYNBRASS,23,1.000,SYNBRASS,match,A31,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,346.5,358.5,A38,A FEMALE,24,1.000,A FEMALE,match,A38,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,359.0,371.0,A41,DAYNITE,24,1.000,DAYNITE,match,A41,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,371.5,383.0,A52,SATISFAC,23,1.000,SATISFAC,match,A52,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,383.5,395.5,A71,DUO SIGN,24,1.000,DUO SIGN,match,A71,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,396.0,408.0,A72,MS - 101,24,1.000,MS-101,match,A72,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,408.5,420.0,A74,TRIPCYCL,23,0.957,TRIPCYCL,match,A74,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,421.0,435.0,A75,LAGOON,28,1.000,LAGOON,match,A75,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,435.5,447.5,A78,SPECTMOD,24,1.000,SPECTMOD,match,A78,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,448.0,460.0,A81,LOFI SYN,24,0.917,LOFI SYN,match,A81,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,460.5,472.0,A86,SYN CLAV,23,1.000,SYN CLAV,match,A86,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,472.5,484.5,B11,POLYLINE,24,1.000,POLYLINE,match,B11,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,485.0,497.0,B14,Z-FIELD,24,1.000,Z-FIELD,match,B14,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,497.5,509.0,B15,SOLINSTR,23,1.000,SOLINSTR,match,B15,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,510.0,521.5,B18,VOC 5TH,23,1.000,VOC 5TH,match,B18,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,522.0,534.0,B21,SEP WAVE,24,1.000,SEP WAVE,match,B21,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,534.5,546.5,B22,SMACK IT,24,1.000,SMACK IT,match,B22,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,547.0,558.5,B28,AIRY VOC,23,1.000,AIRY VOC,match,B28,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,559.0,571.0,B31,BRASSENS,24,1.000,BRASSENS,match,B31,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,571.5,583.5,B38,A MALE,24,1.000,A MALE,match,B38,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,584.0,595.5,B41,TIKTOK,23,1.000,TIKTOK,match,B41,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,596.5,608.0,B46,PLAYTHAT,23,1.000,PLAYTHAT,match,B46,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,608.5,620.5,B48,WHISPAVOC,24,1.000,WISPAVOC,close,B48,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,621.0,633.0,B51,TRANCER,24,1.000,TRANCER,match,B51,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,633.5,645.0,B52,DEETEM,23,0.430,DEE I EM,close,B52,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,645.5,657.5,B58,VOC FLNG,24,1.000,VOC FLNG,match,B58,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,658.0,670.0,B61,SCREAMER,24,1.000,SCREAMER,match,B61,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,670.5,682.0,B62,TECHSTEP,23,1.000,TECHSTEP,match,B62,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,683.0,694.5,B64,X-STEP,23,1.000,X-STEP,match,B64,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,695.0,707.0,B68,VOC WAH,24,1.000,VOC WAH,match,B68,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,707.5,719.5,B71,IDM5100,24,0.938,IDM5100,match,B71,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,720.0,731.5,B72,REV BASS,23,1.000,REV BASS,match,B72,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,732.0,744.0,B74,FLAPPER,24,1.000,FLAPPER,match,B74,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,744.5,756.5,B78,VOC DWGS,24,0.625,VOC DWGS,match,B78,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,757.0,769.0,B81,SQ COMP,24,1.000,SQ COMP,match,B81,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,769.5,781.0,B82,KAMELEON,23,1.000,KAMELEON,match,B82,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,781.5,793.5,B84,PHAZKIT,24,0.542,PHAZKIT,match,B84,"played as a lead, with bend/mod",False,False
+03,Z1poYgEp2sA,801.0,807.0,A46,PHASE EP,11,0.917,PHASE EP,match,A46,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,808.0,810.0,A46,PHASE EP,4,1.000,PHASE EP,match,A46,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,813.5,825.0,A16,TAPE FLT,23,1.000,TAPE FLT,match,A16,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,826.0,838.0,A26,VOX ORG,24,1.000,VOX ORG,match,A26,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,838.5,850.5,A36,SG PIANO,24,1.000,SG PIANO,match,A36,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,851.0,863.0,A56,M1 ORGAN,24,0.958,M1 ORGAN,match,A56,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,863.5,875.0,A86,SYN CLAV,23,0.913,SYN CLAV,match,A86,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,875.0,886.5,B16,WURLY EP,23,1.000,WURLY EP,match,B16,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,887.0,898.5,B26,C-PIANO,23,1.000,C-PIANO,match,B26,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,899.0,910.5,B36,DYNO EP,23,1.000,DYNO EP,match,B36,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,911.0,922.0,B46,PLAYTHAE,22,0.500,PLAYTHAT,close,B46,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,922.5,934.0,B56,ORGAN,23,1.000,ORGAN,match,B56,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,934.5,945.0,B86,VPM EP,21,0.929,VPM EP,match,B86,"played as a lead, no bend/mod",False,False
+03,Z1poYgEp2sA,949.5,960.0,A48,GALAKTIC,21,1.000,GALAKTIC,match,A48,cosmic chaos outro,False,False
+04,ZzLrvuO13As,1.5,12.0,A13,WAKELEAD,21,1.000,WAKELEAD,match,A13,played as a lead (top 10),False,True
+04,ZzLrvuO13As,14.0,24.0,A23,ROBOSYNC,20,1.000,ROBOSYNC,match,A23,played as a lead (top 10),False,True
+04,ZzLrvuO13As,26.0,36.5,A33,FUSIONLD,21,1.000,FUSIONLD,match,A33,played as a lead (top 10),False,True
+04,ZzLrvuO13As,38.5,49.0,A43,WHEEL LD,21,1.000,WHEEL LD,match,A43,played as a lead (top 10),False,True
+04,ZzLrvuO13As,51.0,61.5,A73,PHUNKYLD,21,0.952,PHUNKYLD,match,A73,played as a lead (top 10),False,True
+04,ZzLrvuO13As,63.5,73.5,B13,ARPELEON,20,1.000,ARPELEON,match,B13,played as a lead (top 10),False,True
+04,ZzLrvuO13As,75.5,86.0,B33,POCKETLD,21,1.000,POCKETLD,match,B33,played as a lead (top 10),False,True
+04,ZzLrvuO13As,88.0,98.5,B73,EDGE LD,21,1.000,EDGE LD,match,B73,played as a lead (top 10),False,True
+04,ZzLrvuO13As,100.5,110.5,B83,DA LEAD,20,1.000,DA LEAD,match,B83,played as a lead (top 10),False,True
+04,ZzLrvuO13As,112.5,123.0,A12,MG BASS,21,1.000,MG BASS,match,A12,played as a lead (top 10),False,False
+06,JwfPJSv5GlE,7.0,19.5,A11,ANALOG,25,0.920,ANALOG,match,A11,bass demo,False,False
+06,JwfPJSv5GlE,20.0,32.5,A12,MG BASS,25,1.000,MG BASS,match,A12,bass demo,False,True
+06,JwfPJSv5GlE,33.0,45.5,A13,WAKELEAD,25,0.720,WAKELEAD,match,A13,bass demo,False,False
+06,JwfPJSv5GlE,46.0,58.5,A15,TAPE STR,25,0.960,TAPE STR,match,A15,bass demo,False,False
+06,JwfPJSv5GlE,59.0,71.5,A21,OB JUMPRE,25,0.520,OB JUMPR,close,A21,bass demo,False,False
+06,JwfPJSv5GlE,76.5,89.0,A22,BAKIN'BASS,25,0.520,BAKIN'BS,close,A22,bass demo,False,True
+06,JwfPJSv5GlE,89.5,102.0,A31,SYNBRASS,25,0.920,SYNBRASS,match,A31,bass demo,False,False
+06,JwfPJSv5GlE,102.5,115.0,A32,VELOSLAP,25,0.902,VELOSLAP,match,A32,bass demo,False,True
+06,JwfPJSv5GlE,115.5,128.0,A33,FUSIONLD,25,0.827,FUSIONLD,match,A33,bass demo,False,False
+06,JwfPJSv5GlE,128.5,141.0,A42,JAMI BS,25,0.960,JAMI BS,match,A42,bass demo,False,True
+06,JwfPJSv5GlE,141.5,154.0,A52,SATISFAC,25,0.440,SATISFAC,match,A52,bass demo,False,True
+06,JwfPJSv5GlE,154.5,167.0,A53,8VESAW,25,0.960,8VESAW,match,A53,bass demo,False,False
+06,JwfPJSv5GlE,167.5,180.0,A56,M1 ORGAN,25,0.960,M1 ORGAN,match,A56,bass demo,False,False
+06,JwfPJSv5GlE,180.5,193.0,A62,EVILSTEP,25,0.920,EVILSTEP,match,A62,bass demo,False,True
+06,JwfPJSv5GlE,193.5,206.0,A63,SCARYLD,25,0.704,SCARY LD,match,A63,bass demo,False,False
+06,JwfPJSv5GlE,206.5,219.0,A72,MS -101,24,0.627,MS-101,match,A72,bass demo,False,True
+06,JwfPJSv5GlE,219.5,232.0,A73,PHUNKYLD,25,0.840,PHUNKYLD,match,A73,bass demo,False,False
+06,JwfPJSv5GlE,232.5,246.5,A74,TRIPCYCL,28,0.473,TRIPCYCL,match,A74,bass demo,False,False
+06,JwfPJSv5GlE,247.5,260.0,A81,LOFI SYN,25,0.880,LOFI SYN,match,A81,bass demo,False,False
+06,JwfPJSv5GlE,260.5,273.0,A82,DIRTY,25,1.000,DIRTY,match,A82,bass demo,False,True
+06,JwfPJSv5GlE,273.5,286.0,A86,SYN CLAV,25,0.920,SYN CLAV,match,A86,bass demo,False,False
+06,JwfPJSv5GlE,286.5,299.0,B11,POLYLINE,25,0.720,POLYLINE,match,B11,bass demo,False,False
+06,JwfPJSv5GlE,299.5,312.0,B12,ODDSY BS,25,0.626,ODDSY BS,match,B12,bass demo,False,True
+06,JwfPJSv5GlE,312.5,325.0,B13,ARPELEON,25,0.940,ARPELEON,match,B13,bass demo,False,False
+06,JwfPJSv5GlE,325.5,338.0,B22,SMACK E,25,0.269,SMACK IT,close,B22,bass demo,False,True
+06,JwfPJSv5GlE,338.5,351.0,B32,VPM BASS,25,0.960,VPM BASS,match,B32,bass demo,False,True
+06,JwfPJSv5GlE,351.5,364.0,B33,POCKETLD,25,0.920,POCKETLD,match,B33,bass demo,False,False
+06,JwfPJSv5GlE,364.5,377.0,B41,TIKTOK,25,0.883,TIKTOK,match,B41,bass demo,False,False
+06,JwfPJSv5GlE,377.5,390.0,B42,BUT BASS,25,0.920,BUT BASS,match,B42,bass demo,False,True
+06,JwfPJSv5GlE,390.5,403.0,B45,DEE FEM,25,0.314,LOW PAD,conflict,B52,bass demo,False,True
+06,JwfPJSv5GlE,403.5,416.0,B53,SCREAMLD,25,1.000,SCREAMLD,match,B53,bass demo,False,False
+06,JwfPJSv5GlE,416.5,429.0,B56,ORGAN,25,0.960,ORGAN,match,B56,bass demo,False,False
+06,JwfPJSv5GlE,429.5,442.0,B61,SCREAMER,25,1.000,SCREAMER,match,B61,bass demo,False,False
+06,JwfPJSv5GlE,442.5,455.0,B62,TECHSTEP,25,0.691,TECHSTEP,match,B62,bass demo,False,True
+06,JwfPJSv5GlE,455.5,468.0,B72,REV BASS,25,0.680,REV BASS,match,B72,bass demo,False,True
+06,JwfPJSv5GlE,468.5,481.0,B82,KAMELEON,25,0.920,KAMELEON,match,B82,bass demo,False,True
+06,JwfPJSv5GlE,481.5,494.0,B83,DA LEAD,25,1.000,DA LEAD,match,B83,bass demo,False,False
+07,6fjsOW_VoiE,4.0,31.5,A15,TAPE STR,55,1.000,TAPE STR,match,A15,pad/strings demo,False,True
+07,6fjsOW_VoiE,33.0,60.0,A21,OB JUMPR,54,0.889,OB JUMPR,match,A21,pad/strings demo,False,False
+07,6fjsOW_VoiE,61.5,89.0,A25,PWM STR,55,1.000,PWM STR,match,A25,pad/strings demo,False,True
+07,6fjsOW_VoiE,91.0,118.5,A31,SYNBRASS,55,1.000,SYNBRASS,match,A31,pad/strings demo,False,False
+07,6fjsOW_VoiE,120.0,147.5,A35,WHOO PAD,55,0.527,WHOO PAD,match,A35,pad/strings demo,False,True
+07,6fjsOW_VoiE,149.0,176.5,A45,WARM PAD,55,1.000,WARM PAD,match,A45,pad/strings demo,False,True
+07,6fjsOW_VoiE,180.0,207.5,A51,SLIP PAD,55,1.000,SLIP PAD,match,A51,pad/strings demo,False,False
+07,6fjsOW_VoiE,210.5,238.0,A55,EVOLUTION,55,1.000,EVOLTION,close,A55,pad/strings demo,False,True
+07,6fjsOW_VoiE,245.0,272.5,A61,FILLER,55,1.000,FILLER,match,A61,pad/strings demo,False,False
+07,6fjsOW_VoiE,275.0,302.5,A65,BPF PLUS,55,1.000,BPF PLUS,match,A65,pad/strings demo,False,True
+07,6fjsOW_VoiE,307.0,334.5,A66,RADIATE,55,1.000,RADIATE,match,A66,pad/strings demo,False,False
+07,6fjsOW_VoiE,339.0,366.5,A75,LAGOON,55,1.000,LAGOON,match,A75,pad/strings demo,False,True
+07,6fjsOW_VoiE,369.5,397.0,A76,ICEFIELD,55,1.000,ICEFIELD,match,A76,pad/strings demo,False,False
+07,6fjsOW_VoiE,399.5,427.0,A85,MELTYPAD,55,0.982,MELTYPAD,match,A85,pad/strings demo,False,True
+07,6fjsOW_VoiE,429.5,457.0,B15,SOLINSTR,55,1.000,SOLINSTR,match,B15,pad/strings demo,False,True
+07,6fjsOW_VoiE,459.0,486.5,B21,SEP WAVE,55,1.000,SEP WAVE,match,B21,pad/strings demo,False,False
+07,6fjsOW_VoiE,489.0,516.5,B24,AMBIDRIVE,55,1.000,AMBDRIVE,close,B24,pad/strings demo,False,False
+07,6fjsOW_VoiE,519.5,547.0,B25,MOTHER,55,1.000,MOTHER,match,B25,pad/strings demo,False,True
+07,6fjsOW_VoiE,550.5,578.0,B34,S&H PAD,55,1.000,S&H PAD,match,B34,pad/strings demo,False,False
+07,6fjsOW_VoiE,583.0,610.5,B35,AIRGLASS,55,1.000,AIRGLASS,match,B35,pad/strings demo,False,True
+07,6fjsOW_VoiE,613.5,641.0,B45,LOW PAD,55,1.000,LOW PAD,match,B45,pad/strings demo,False,True
+07,6fjsOW_VoiE,643.0,670.5,B47,FROM 2036,55,1.000,FROM2036,match,B47,pad/strings demo,False,False
+07,6fjsOW_VoiE,674.5,702.0,B55,FLASHPAD,55,0.909,FLASHPAD,match,B55,pad/strings demo,False,True
+07,6fjsOW_VoiE,704.5,732.0,B65,BELLY,55,1.000,BELLY,match,B65,pad/strings demo,False,True
+07,6fjsOW_VoiE,736.0,763.5,B71,IDM5100,55,0.545,IDM5100,match,B71,pad/strings demo,False,False
+07,6fjsOW_VoiE,765.5,793.0,B75,SWEEPPAD,55,1.000,SWEEPPAD,match,B75,pad/strings demo,False,True
+07,6fjsOW_VoiE,803.0,830.5,B76,DEEPBELLR,55,0.545,DEEPBELL,close,B76,pad/strings demo,False,False
+07,6fjsOW_VoiE,833.0,860.5,B85,HIGH STR,55,1.000,HIGH STR,match,B85,pad/strings demo,False,True
+08,J8u1jORmjKs,2.5,20.5,A12,TIMELINE,36,0.877,MG BASS,conflict,A14,arp/motion category demo,False,True
+08,J8u1jORmjKs,22.0,40.0,A24,VPM ARP,36,0.872,VPM ARP,match,A24,arp/motion category demo,False,True
+08,J8u1jORmjKs,42.0,59.5,A34,MINDTRIP,35,1.000,MINDTRIP,match,A34,arp/motion category demo,False,True
+08,J8u1jORmjKs,61.5,79.5,A44,BTRFLYFX,36,0.417,BTRFLYFX,match,A44,arp/motion category demo,False,True
+08,J8u1jORmjKs,82.0,100.0,A54,BUILDER,36,1.000,BUILDER,match,A54,arp/motion category demo,False,True
+08,J8u1jORmjKs,102.5,120.5,A64,MODSWEEP,36,1.000,MODSWEEP,match,A64,arp/motion category demo,False,True
+08,J8u1jORmjKs,123.0,140.5,A74,TRIPCYCL,35,0.971,TRIPCYCL,match,A74,arp/motion category demo,False,True
+08,J8u1jORmjKs,143.0,161.0,A84,RHYZMICA,36,0.490,RHYZMICA,match,A84,arp/motion category demo,False,True
+08,J8u1jORmjKs,163.5,181.5,B14,L-FIELD,36,0.528,Z-FIELD,close,B14,arp/motion category demo,False,True
+08,J8u1jORmjKs,184.5,202.5,B24,AMBDRIVE,35,0.643,AMBDRIVE,match,B24,arp/motion category demo,False,True
+08,J8u1jORmjKs,205.5,223.5,B34,S&H PAD,36,0.917,S&H PAD,match,B34,arp/motion category demo,False,True
+08,J8u1jORmjKs,228.5,246.5,B44,TLKVOXER,36,0.306,TLKVOXER,match,B44,arp/motion category demo,False,True
+08,J8u1jORmjKs,248.5,266.5,B54,DIGIPUMP,36,0.794,DIGIPUMP,match,B54,arp/motion category demo,False,True
+08,J8u1jORmjKs,268.5,286.5,B64,X-STEP,36,1.000,X-STEP,match,B64,arp/motion category demo,False,True
+08,J8u1jORmjKs,288.0,306.0,B74,FLAPPER,36,1.000,FLAPPER,match,B74,arp/motion category demo,False,True
+08,J8u1jORmjKs,307.5,325.5,B84,PHAZKIT,36,0.521,PHAZKIT,match,B84,arp/motion category demo,False,True
+08,J8u1jORmjKs,330.0,348.0,A11,ANALOG,36,0.861,ANALOG,match,A11,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,350.0,368.0,A21,OB JUMPR,36,0.917,OB JUMPR,match,A21,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,369.5,387.5,A31,SYNBRASS,36,0.694,SYNBRASS,match,A31,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,389.5,407.5,A41,DAYNITE,36,0.833,DAYNITE,match,A41,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,409.5,427.5,A51,SLIP PAD,36,0.556,SLIP PAD,match,A51,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,430.0,448.0,A61,FILLER,36,1.000,FILLER,match,A61,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,450.5,468.5,A71,DUO SIGN,36,1.000,DUO SIGN,match,A71,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,470.0,488.0,A81,LOFI SYN,36,1.000,LOFI SYN,match,A81,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,489.5,507.5,B11,POLYLINE,36,0.528,POLYLINE,match,B11,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,509.5,527.5,B21,SEP WAVE,36,0.861,SEP WAVE,match,B21,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,529.0,547.0,B31,BRASSENS,36,1.000,BRASSENS,match,B31,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,548.5,566.5,B41,TIKTOK,36,0.972,TIKTOK,match,B41,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,568.5,586.0,B51,TRANCER,35,1.000,TRANCER,match,B51,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,588.0,606.0,B61,SCREAMER,36,0.750,SCREAMER,match,B61,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,607.5,625.5,B71,IDM5100,36,0.608,IDM5100,match,B71,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,627.0,645.0,B81,SO COMP,36,0.667,SQ COMP,close,B81,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,647.5,665.5,A13,WAKELEAD,36,0.778,WAKELEAD,match,A13,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,667.0,685.0,A23,ROBOSYNC,36,0.875,ROBOSYNC,match,A23,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,686.0,704.0,A33,FUSIONLD,36,0.952,FUSIONLD,match,A33,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,705.5,723.5,A43,WHEEL LD,36,0.917,WHEEL LD,match,A43,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,724.5,742.5,A53,8VESAW,36,0.625,8VESAW,match,A53,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,744.0,762.0,A63,SCARYLD,36,0.959,SCARY LD,match,A63,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,763.5,781.0,A73,PHYNKYLD,35,0.329,PHUNKYLD,close,A73,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,782.5,800.5,A83,UNISONSO,36,0.938,UNISONSQ,close,A83,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,802.0,820.0,B13,ARPELEON,36,0.849,ARPELEON,match,B13,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,821.0,839.0,B23,MG 5THLD,36,0.582,MG 5THLD,match,B23,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,840.5,858.5,B33,POCKETLD,36,0.556,POCKETLD,match,B33,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,859.5,877.5,B43,FUN LEAD,36,1.000,FUN LEAD,match,B43,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,879.0,897.0,B53,SCREAMLD,36,0.767,SCREAMLD,match,B53,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,898.5,901.0,B63,SCIENCE,4,0.800,SCIENCE,match,B63,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,901.5,916.0,B63,SCIENCE,28,0.931,SCIENCE,match,B63,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,917.5,935.5,B73,EDGE LD,36,1.000,EDGE LD,match,B73,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,937.0,955.0,B83,DA LEAD,36,0.806,DA LEAD,match,B83,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,957.5,975.5,A12,MG BASS,36,0.861,MG BASS,match,A12,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,977.0,995.0,A16,TAPE FLT,36,0.611,TAPE FLT,match,A16,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,996.0,1014.0,A22,BAKIN'BS,36,0.806,BAKIN'BS,match,A22,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1015.5,1033.5,A42,JAMI BS,36,0.273,JAMI BS,match,A42,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1035.0,1053.0,A46,PHASE EP,36,1.000,PHASE EP,match,A46,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1054.0,1072.0,A72,MS-101,36,1.000,MS-101,match,A72,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1073.5,1091.5,A76,ICEFIELD,36,0.833,ICEFIELD,match,A76,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1092.5,1110.5,A82,DIRTY,36,0.889,DIRTY,match,A82,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1112.0,1130.0,B16,WURLY EP,36,1.000,WURLY EP,match,B16,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1131.0,1149.0,B22,SMACK IT,36,1.000,SMACK IT,match,B22,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1150.5,1168.5,B26,C-PIANO,36,1.000,C-PIANO,match,B26,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1170.0,1187.5,B32,VPM BASS,35,0.714,VPM BASS,match,B32,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1189.0,1207.0,B62,TECHSTEP,36,0.639,TECHSTEP,match,B62,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1208.5,1226.5,B72,REV BASS,36,0.972,REV BASS,match,B72,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1227.5,1245.5,B76,DEEPBELL,36,0.972,DEEPBELL,match,B76,arpeggiator switched on by player,True,False
+08,J8u1jORmjKs,1247.0,1265.0,B36,DYNO EP,36,0.972,DYNO EP,match,B36,arpeggiator switched on by player,True,False
+09,PfDeRGHUj2c,3.0,20.5,A86,SYN CLAV,35,1.000,SYN CLAV,match,A86,clav demo,False,True
+09,PfDeRGHUj2c,21.5,38.0,B46,PLAYTHAT,33,1.000,PLAYTHAT,match,B46,clav demo,False,True
+10,RbQZXPZ6TJQ,3.0,18.0,A17,KROSS FX,30,1.000,KROSS FX,match,A17,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,19.5,23.5,A27,SYN DRUM,8,1.000,SYN DRUM,match,A27,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,25.5,33.5,A37,8BIT GAL,16,1.000,8BIT GAL,match,A37,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,35.0,45.0,A47,DOMINOR,20,0.550,DOMIN8OR,close,A47,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,47.5,57.5,A57,CHORDHIT,20,1.000,CHORDHIT,match,A57,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,60.5,69.5,A67,GROWLEX,18,1.000,GROWLFX,close,A67,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,71.5,79.0,A77,P6 CHORD,15,1.000,P6 CHORD,match,A77,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,82.0,98.5,A87,JUNGLE,33,1.000,JUNGLE,match,A87,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,102.5,112.5,B17,INSPACE,20,1.000,INSPACE,match,B17,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,114.5,128.0,B27,SIREN,27,1.000,SIREN,match,B27,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,131.0,136.5,B37,ORGCHORD,11,0.500,ORGCHORD,match,B37,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,140.0,160.0,B47,FROM2036,40,1.000,FROM2036,match,B47,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,163.5,169.0,B57,2MANYOSC,11,0.500,2MANYOSC,match,B57,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,170.5,180.5,B67,BITBUG,20,1.000,BITBUG,match,B67,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,182.5,187.0,B77,ESKAYTWO,9,0.667,ESKAYTWO,match,B77,fx/hits demo,False,True
+10,RbQZXPZ6TJQ,188.5,203.5,B87,BOMBDROP,30,1.000,BOMBDROP,match,B87,fx/hits demo,False,True
+11,7G4wzpgoicI,3.0,32.5,A36,SG PIANO,59,1.000,SG PIANO,match,A36,piano demo,False,True
+11,7G4wzpgoicI,34.5,56.5,A36,SG PIANO,44,1.000,SG PIANO,match,A36,piano demo,False,True
+12,q2Dq5vanVTM,3.0,27.0,A46,PHASE EP,45,0.938,PHASE EP,match,A46,rhodes demo,False,True
+12,q2Dq5vanVTM,37.5,56.0,A46,PHASE EP,37,1.000,PHASE EP,match,A46,rhodes demo,False,True
+12,q2Dq5vanVTM,58.0,65.5,A46,PHASE EP,14,0.933,PHASE EP,match,A46,rhodes demo,False,True
+12,q2Dq5vanVTM,66.0,80.0,A46,PHASE EP,27,0.964,PHASE EP,match,A46,rhodes demo,False,True
+12,q2Dq5vanVTM,82.0,84.5,A46,PHASE EP,5,1.000,PHASE EP,match,A46,rhodes demo,False,True
+12,q2Dq5vanVTM,85.5,87.5,A46,PHASE EP,4,1.000,PHASE EP,match,A46,rhodes demo,False,True
+13,jTYoNrTZbqs,3.0,45.0,B16,WURLY EP,83,0.988,WURLY EP,match,B16,wurly demo,False,True
+13,jTYoNrTZbqs,47.0,56.0,B16,WURLY EP,17,0.944,WURLY EP,match,B16,wurly demo,False,True
+13,jTYoNrTZbqs,58.0,68.5,B16,WURLY EP,21,1.000,WURLY EP,match,B16,wurly demo,False,True
+13,jTYoNrTZbqs,73.0,87.5,B16,WURLY EP,27,0.931,WURLY EP,match,B16,wurly demo,False,True
+14,PJyXyQnFwTo,0.0,6.0,B84,PHAZKIT,12,1.000,PHAZKIT,match,B84,single-preset noodle,False,True
+14,PJyXyQnFwTo,11.5,17.0,B84,PHAZKIT,11,1.000,PHAZKIT,match,B84,single-preset noodle,False,True
+14,PJyXyQnFwTo,18.0,96.5,B84,PHAZKIT,156,0.994,PHAZKIT,match,B84,single-preset noodle,False,True
+14,PJyXyQnFwTo,97.5,99.0,B84,PHAZKIT,3,1.000,PHAZKIT,match,B84,single-preset noodle,False,True
+14,PJyXyQnFwTo,100.5,113.0,B84,PHAZKIT,25,1.000,PHAZKIT,match,B84,single-preset noodle,False,True
+14,PJyXyQnFwTo,118.5,128.5,B84,PHAZKIT,20,1.000,PHAZKIT,match,B84,single-preset noodle,False,True
+15,rJ2icALlQ4k,0.0,22.5,A21,OB JUMPER,42,0.933,OB JUMPR,close,A21,single-preset noodle,False,True
+15,rJ2icALlQ4k,37.0,46.0,A21,OB JUMPER,17,0.944,OB JUMPR,close,A21,single-preset noodle,False,True
+15,rJ2icALlQ4k,48.0,56.5,A21,OB JUMPER,16,0.941,OB JUMPR,close,A21,single-preset noodle,False,True
+15,rJ2icALlQ4k,58.5,68.0,A21,OB JUMPER,18,0.947,OB JUMPR,close,A21,single-preset noodle,False,True
+15,rJ2icALlQ4k,71.0,78.0,A21,OB JUMPER,12,0.857,OB JUMPR,close,A21,single-preset noodle,False,True
