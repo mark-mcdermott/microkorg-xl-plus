@@ -1,0 +1,95 @@
+{
+  "program": "A43",
+  "clip": "reference/clips/03_0041.0s_A43_WHEEL-LD_synth.wav",
+  "notes": 36,
+  "distance_db_standin": 8.28,
+  "distance_db_fitted": 0.97,
+  "scouts": [
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 1.18
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 1.33
+    },
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 1.51
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 1.54
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 1.58
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 1.67
+    },
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 1.87
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 1.89
+    }
+  ],
+  "fitted": {
+    "Transpose": -12,
+    "UnisonMode": 1,
+    "UnisonDetune": 1,
+    "Osc1C1": 34,
+    "Osc1C2": 51,
+    "Osc2Wave": 3,
+    "Osc2Semi": 12,
+    "Osc2Tune": -15,
+    "Osc1Level": 100,
+    "Osc2Level": 126,
+    "Cutoff1": 103,
+    "Reso1": 80,
+    "TypeBal": 46,
+    "Eg1Int1": -8,
+    "KeyTrack1": 125,
+    "Eg1Attack": 29,
+    "Eg1Decay": 26,
+    "Eg1Sustain": 73,
+    "Eg1Release": 4,
+    "Eg2Attack": 3,
+    "Eg2Decay": 96,
+    "Eg2Sustain": 7,
+    "Eg2Release": 1,
+    "WsDepth": 2,
+    "EqLoGain": 15,
+    "EqHiGain": -20,
+    "Osc1Wave": 3,
+    "Osc1Mod": 0
+  }
+}

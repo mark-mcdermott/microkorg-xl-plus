@@ -1,0 +1,95 @@
+{
+  "program": "B73",
+  "clip": "reference/clips/03_0179.0s_B73_EDGE-LD_synth.wav",
+  "notes": 39,
+  "distance_db_standin": 6.51,
+  "distance_db_fitted": 2.77,
+  "scouts": [
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 3.72
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 4.07
+    },
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 4.55
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 4.59
+    },
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 4.77
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 4.84
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 4.92
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 5.25
+    }
+  ],
+  "fitted": {
+    "Transpose": -12,
+    "UnisonMode": 0,
+    "UnisonDetune": 20,
+    "Osc1C1": 92,
+    "Osc1C2": 53,
+    "Osc2Wave": 0,
+    "Osc2Semi": 0,
+    "Osc2Tune": 6,
+    "Osc1Level": 117,
+    "Osc2Level": 77,
+    "Cutoff1": 126,
+    "Reso1": 54,
+    "TypeBal": 14,
+    "Eg1Int1": -52,
+    "KeyTrack1": 143,
+    "Eg1Attack": 41,
+    "Eg1Decay": 90,
+    "Eg1Sustain": 25,
+    "Eg1Release": 66,
+    "Eg2Attack": 24,
+    "Eg2Decay": 108,
+    "Eg2Sustain": 55,
+    "Eg2Release": 3,
+    "WsDepth": 32,
+    "EqLoGain": 29,
+    "EqHiGain": 29,
+    "Osc1Wave": 0,
+    "Osc1Mod": 0
+  }
+}

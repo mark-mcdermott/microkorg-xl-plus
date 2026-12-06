@@ -32,6 +32,9 @@ target_include_directories(xl_core PUBLIC src)
 target_compile_options(xl_core PRIVATE -Wall -Wextra -Wno-deprecated-anon-enum-enum-conversion -Wno-format-security)
 set_target_properties(xl_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
+add_executable(xl_render tools/render/Main.cpp)
+target_link_libraries(xl_render PRIVATE xl_core)
+
 file(GLOB XL_SPRITES CONFIGURE_DEPENDS assets/generated/*.png)
 juce_add_binary_data(xl_assets
     NAMESPACE XlAssets

@@ -1,0 +1,87 @@
+{
+  "program": "A73",
+  "clip": "reference/clips/03_0078.0s_A73_PHUNKYLD_synth.wav",
+  "notes": 14,
+  "distance_db_standin": 8.76,
+  "distance_db_fitted": 4.24,
+  "scouts": [
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 4.91
+    },
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 5.01
+    },
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 5.72
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 5.79
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 5.86
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 6.03
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 6.05
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 6.13
+    }
+  ],
+  "fitted": {
+    "Osc1C1": 63,
+    "Osc2Wave": 1,
+    "Osc2Semi": 12,
+    "Osc2Tune": -6,
+    "Osc1Level": 127,
+    "Osc2Level": 85,
+    "Cutoff1": 125,
+    "Reso1": 27,
+    "Eg1Int1": -40,
+    "KeyTrack1": 70,
+    "Eg1Attack": 21,
+    "Eg1Decay": 2,
+    "Eg1Sustain": 91,
+    "Eg1Release": 0,
+    "Eg2Attack": 0,
+    "Eg2Decay": 45,
+    "Eg2Sustain": 97,
+    "Eg2Release": 8,
+    "Osc1Wave": 0,
+    "Osc1Mod": 2
+  }
+}

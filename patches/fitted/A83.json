@@ -1,0 +1,87 @@
+{
+  "program": "A83",
+  "clip": "reference/clips/03_0090.5s_A83_UNISONSQ_synth.wav",
+  "notes": 14,
+  "distance_db_standin": 8.73,
+  "distance_db_fitted": 4.11,
+  "scouts": [
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 5.01
+    },
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 5.17
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 5.35
+    },
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 5.46
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 5.67
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 5.67
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 6.07
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 6.08
+    }
+  ],
+  "fitted": {
+    "Osc1C1": 3,
+    "Osc2Wave": 0,
+    "Osc2Semi": 0,
+    "Osc2Tune": 9,
+    "Osc1Level": 103,
+    "Osc2Level": 81,
+    "Cutoff1": 127,
+    "Reso1": 54,
+    "Eg1Int1": -25,
+    "KeyTrack1": 47,
+    "Eg1Attack": 47,
+    "Eg1Decay": 50,
+    "Eg1Sustain": 19,
+    "Eg1Release": 1,
+    "Eg2Attack": 0,
+    "Eg2Decay": 0,
+    "Eg2Sustain": 14,
+    "Eg2Release": 55,
+    "Osc1Wave": 3,
+    "Osc1Mod": 0
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "program": "A53",
+  "clip": "reference/clips/03_0053.0s_A53_8VESAW_synth.wav",
+  "notes": 20,
+  "distance_db_standin": 5.67,
+  "distance_db_fitted": 2.61,
+  "scouts": [
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 3.48
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 3.6
+    },
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 3.7
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 3.84
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 4.04
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 4.1
+    },
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 4.97
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 5.59
+    }
+  ],
+  "fitted": {
+    "Osc1C1": 86,
+    "Osc2Wave": 1,
+    "Osc2Semi": 0,
+    "Osc2Tune": -8,
+    "Osc1Level": 109,
+    "Osc2Level": 105,
+    "Cutoff1": 102,
+    "Reso1": 21,
+    "Eg1Int1": 9,
+    "KeyTrack1": 58,
+    "Eg1Attack": 23,
+    "Eg1Decay": 2,
+    "Eg1Sustain": 50,
+    "Eg1Release": 31,
+    "Eg2Attack": 12,
+    "Eg2Decay": 0,
+    "Eg2Sustain": 16,
+    "Eg2Release": 18,
+    "Osc1Wave": 0,
+    "Osc1Mod": 0
+  }
+}

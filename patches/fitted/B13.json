@@ -1,0 +1,95 @@
+{
+  "program": "B13",
+  "clip": "reference/clips/03_0105.0s_B13_ARPELEON_synth.wav",
+  "notes": 38,
+  "distance_db_standin": 11.22,
+  "distance_db_fitted": 2.91,
+  "scouts": [
+    {
+      "osc1": [
+        0,
+        2
+      ],
+      "distance_db": 3.25
+    },
+    {
+      "osc1": [
+        1,
+        0
+      ],
+      "distance_db": 3.37
+    },
+    {
+      "osc1": [
+        0,
+        0
+      ],
+      "distance_db": 3.44
+    },
+    {
+      "osc1": [
+        3,
+        0
+      ],
+      "distance_db": 3.47
+    },
+    {
+      "osc1": [
+        1,
+        2
+      ],
+      "distance_db": 3.96
+    },
+    {
+      "osc1": [
+        2,
+        0
+      ],
+      "distance_db": 3.97
+    },
+    {
+      "osc1": [
+        2,
+        2
+      ],
+      "distance_db": 4.22
+    },
+    {
+      "osc1": [
+        3,
+        2
+      ],
+      "distance_db": 4.53
+    }
+  ],
+  "fitted": {
+    "Transpose": 0,
+    "UnisonMode": 0,
+    "UnisonDetune": 21,
+    "Osc1C1": 47,
+    "Osc1C2": 85,
+    "Osc2Wave": 3,
+    "Osc2Semi": 0,
+    "Osc2Tune": -2,
+    "Osc1Level": 96,
+    "Osc2Level": 39,
+    "Cutoff1": 64,
+    "Reso1": 61,
+    "TypeBal": 26,
+    "Eg1Int1": -42,
+    "KeyTrack1": 91,
+    "Eg1Attack": 61,
+    "Eg1Decay": 4,
+    "Eg1Sustain": 118,
+    "Eg1Release": 15,
+    "Eg2Attack": 9,
+    "Eg2Decay": 64,
+    "Eg2Sustain": 46,
+    "Eg2Release": 20,
+    "WsDepth": 44,
+    "EqLoGain": 30,
+    "EqHiGain": -29,
+    "Osc1Wave": 0,
+    "Osc1Mod": 2
+  }
+}
